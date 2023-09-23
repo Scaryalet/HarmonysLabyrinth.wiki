@@ -1,14 +1,14 @@
 **Constraints:**
 
-**Project Duration:**
+**Project Duration:** 18/09/23 - 12/11/23
 
 **Alpha due:**
 
-**Engine:**
+**Engine:** Unity
 
-**Target Platforms:**
+**Target Platforms:** Windows
 
-**Primary Programming Language:**
+**Primary Programming Language:** C#
 
 **Project Methodology:**
 
