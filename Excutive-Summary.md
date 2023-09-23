@@ -7,6 +7,7 @@
 ### Unique Selling Points
 
 **Features:** 
+
 A dark and mysterious atmosphere that appeals to players who like an emersive and emotionally rich storyline.
 
 Puzzle solving with music. This games gameplay is focused on music. Players must engage with the music to move further in the game.
@@ -17,6 +18,7 @@ An engaging storyline. This game features a story about Harmony, a musician who 
 
 
 **Target Audience:**
+
 Age Group: Teens and young adults who are interested in puzzle solving games.
 
 Appeals to casual and hardcore gamers. The game features an engaging story and complex puzzles to keep casual and hardcore gamers interested.
@@ -25,6 +27,7 @@ Music enthusiests will enjoy this game. It features original melodies, and focus
 
 
 **What Sets It Apart:**
+
 The music based puzzle solving sets it apart from other puzzles games. Players must engage with the music to progress, making it a one-of-a-kind gaming experience.
 
 The dark and emotional atmosphere sets it apart from other lighthearted puzzle games.
