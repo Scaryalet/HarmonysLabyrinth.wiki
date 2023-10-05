@@ -35,3 +35,18 @@ The dark and emotional atmosphere sets it apart from other lighthearted puzzle g
 The game features a narrative driven gameplay which sets it apart from most game mechanic driven puzzle games.
 
 In essence, "Harmony's Labyrinth" distinguishes itself through its innovative combination of music, gravity, moving obstacles, and puzzles, coupled with a dark and emotionally charged atmosphere. It offers a unique and engaging experience that caters to players seeking a deeper connection to both the gameplay and the story.
+
+
+Story:
+
+Is it based on any ideas or reference anything?
+
+Does it aim to solve any problems?
+
+Does it look at any difficult subjects? This game looks at identity.
+
+What is good about it?
+
+Why did you choose this idea?
+
+Is this idea special to you?
