@@ -37,3 +37,12 @@ Obstactles : Moving walls and platforms. Switches that need to be held down to m
 Timer : Some levels will include a timer, complete the puzzle within a certain amount of time to proceed.
 
 Sound and Visual feedback : Note sounds play when you collect orbs. When arrangement is correct, portal to finish the level will appear. If arrangement is incorrect, the level will reset the notes will play again.
+
+
+### Game Rules
+
+Each level starts with notes playing. You can listen and see the notes as many times as you like. Once you click start, the option to see/hear the notes goes, you can't see/hear them while you complete the level. 
+
+Navigate the maze, collects and place the orbs in the correct order. If correct a portal appears to finish the level. If incorrect, a pop-up appears telling you it is incorrect and the level restarts, allowing you to listen and see the notes again.
+
+If it is a timed level, the time you must complete the level will be shown. You can keep track of the time in the top right corner.
