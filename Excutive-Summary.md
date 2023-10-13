@@ -41,7 +41,7 @@ In essence, "Harmony's Labyrinth" distinguishes itself through its innovative co
 **Is it based on any ideas or reference anything?** I came up with this idea while watching medical drama television series, and seeing episodes based on patients suffering brain trauma and losing their memories. Also diseases such as Dementia which can make you lose your identity.
 
 
-Does it aim to solve any problems?
+**Does it aim to solve any problems?** It doesn't really aim to solve any problems, it mainly makes the player think about what is important to them, and what they would do if they lost their memories.
 
 **Does it look at any difficult subjects?** This game looks at identity, more specifically loss of identity which can be a difficult subject.
 
