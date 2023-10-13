@@ -1,6 +1,6 @@
 # **Harmony's Labyrinth**
 
-Integrated Design Document
+### ## Integrated Design Document
 
 
 Emma Mason
