@@ -27,6 +27,8 @@ Gameplay Overview
 
     Core Functionality / Mechanisms
 
+    Game Rules
+
 Project Paramaters
 
 UI Design
