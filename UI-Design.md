@@ -28,7 +28,6 @@ Once you start the level, during the tutorial pop-up boxes will appear to instru
 ![Tutorial](https://github.com/Scaryalet/HarmonysLabyrinth/assets/127927721/5e438037-00d5-4885-a8cb-40bdc0a7f9e5)
 
 
-Lastly the pause menu keeps a similar appearance to the other menus throughout the game. Everything focuses on a minimal approach  
+Lastly the pause menu keeps a similar appearance to the other menus throughout the game. Everything focuses on a minimal approach, only necessary information is displayed so the user isn't overwhelmed.
 
-Screenshots of UI.
-Discuss UI. 
+![PauseMenu](https://github.com/Scaryalet/HarmonysLabyrinth/assets/127927721/c588f383-20ef-42b9-b598-47ffe59711f9)
