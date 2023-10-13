@@ -6,9 +6,15 @@ Integrated Design Document
 Emma Mason
 
 **Table of Contents:**
-
 Home
-
+Executive Summary
+    Mission Statement
+    High Concept
+    Unique Selling Points
+    The Idea
+Gameplay Overview
+Project Paramaters
+UI
 
 
 
