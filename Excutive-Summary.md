@@ -36,15 +36,16 @@ The game features a narrative driven gameplay which sets it apart from most game
 
 In essence, "Harmony's Labyrinth" distinguishes itself through its innovative combination of music, gravity, moving obstacles, and puzzles, coupled with a dark and emotionally charged atmosphere. It offers a unique and engaging experience that caters to players seeking a deeper connection to both the gameplay and the story.
 
+### The Idea
 
+**Is it based on any ideas or reference anything?** I came up with this idea while watching medical drama television series, and seeing episodes based on patients suffering brain trauma and losing their memories. Also diseases such as Dementia which can make you lose your identity.
 
-Is it based on any ideas or reference anything?
 
 Does it aim to solve any problems?
 
-Does it look at any difficult subjects? This game looks at identity.
+**Does it look at any difficult subjects?** This game looks at identity, more specifically loss of identity which can be a difficult subject.
 
 
-Why did you choose this idea?
+**Why did you choose this idea?** As someone who has entered parenthood, I changed completely and it led me to loding my identity. I also have a parent with dementia so the idea of losing your memories, losing yourself, it felt strong to me. I included music, as learning music has been linked to increasing brain function. Music is also a big part of my life.
 
-Is this idea special to you?
+**Is this idea special to you?** Because of my history and family history, yes this idea is special to me. Including music was important as it is something I have always been interested in. Creating a game that tackles identity, includes my love of music and puzzles brings together many aspects of my life.
