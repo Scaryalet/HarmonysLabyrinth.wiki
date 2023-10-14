@@ -15,13 +15,13 @@ Home
 
 [Excutive Summary](https://github.com/Scaryalet/HarmonysLabyrinth/wiki/Excutive-Summary)
 
-    [Mission Statment](https://github.com/Scaryalet/HarmonysLabyrinth/wiki/Excutive-Summary#mission-statement)
+[Mission Statment](https://github.com/Scaryalet/HarmonysLabyrinth/wiki/Excutive-Summary#mission-statement)
 
-    [High Concept](https://github.com/Scaryalet/HarmonysLabyrinth/wiki/Excutive-Summary#high-concept)
+[High Concept](https://github.com/Scaryalet/HarmonysLabyrinth/wiki/Excutive-Summary#high-concept)
 
-    [Unique Selling Points](https://github.com/Scaryalet/HarmonysLabyrinth/wiki/Excutive-Summary#unique-selling-points)
+[Unique Selling Points](https://github.com/Scaryalet/HarmonysLabyrinth/wiki/Excutive-Summary#unique-selling-points)
 
-    [The Idea](https://github.com/Scaryalet/HarmonysLabyrinth/wiki/Excutive-Summary#the-idea)
+[The Idea](https://github.com/Scaryalet/HarmonysLabyrinth/wiki/Excutive-Summary#the-idea)
 
 Gameplay Overview
 
