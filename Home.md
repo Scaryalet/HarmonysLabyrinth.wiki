@@ -13,15 +13,15 @@ Emma Mason
 
 Home
 
-Executive Summary
+[Excutive Summary](https://github.com/Scaryalet/HarmonysLabyrinth/wiki/Excutive-Summary)
 
-    Mission Statement
+    [Mission Statment](https://github.com/Scaryalet/HarmonysLabyrinth/wiki/Excutive-Summary#mission-statement)
 
-    High Concept
+    [High Concept](https://github.com/Scaryalet/HarmonysLabyrinth/wiki/Excutive-Summary#high-concept)
 
-    Unique Selling Points
+    [Unique Selling Points](https://github.com/Scaryalet/HarmonysLabyrinth/wiki/Excutive-Summary#unique-selling-points)
 
-    The Idea
+    [The Idea](https://github.com/Scaryalet/HarmonysLabyrinth/wiki/Excutive-Summary#the-idea)
 
 Gameplay Overview
 
