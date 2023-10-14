@@ -29,9 +29,9 @@ Emma Mason
 
 * [Game Rules](https://github.com/Scaryalet/HarmonysLabyrinth/wiki/Gameplay-Overview#game-rules)
 
-Project Paramaters
+**[Project Parameters](https://github.com/Scaryalet/HarmonysLabyrinth/wiki/Project-Parameters)**
 
-UI Design
+**[UI Design](https://github.com/Scaryalet/HarmonysLabyrinth/wiki/UI-Design)**
 
 
 ***
